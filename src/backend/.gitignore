@@ -1,0 +1,30 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Secrets & environment files (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# Local SQLite / logs
+*.db
+*.sqlite3
+logs/
+*.log
+
+# OS & editor files
+.DS_Store
+.vscode/
+.idea/
