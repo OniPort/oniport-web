@@ -9,7 +9,6 @@ const API_BASE_URL = (
   '/api/v1'
 ).replace(/\/+$/, '');
 
-
 const MUTATING_METHODS = new Set(['POST', 'PUT', 'PATCH', 'DELETE']);
 
 function getCookie(name) {
